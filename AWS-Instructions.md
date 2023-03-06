@@ -1,5 +1,5 @@
 # BCER-API build and tag docker image
-1. Created database in AWS Aurora Postgres, provided conncetion information to app team.
+1. Create the database in AWS Aurora Postgres, provide connection information to BCER Support team.
     see ./aurora_create_db.sql for script
 
 2. Docker, from the app folder
